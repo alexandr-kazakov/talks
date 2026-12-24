@@ -6,8 +6,8 @@ Source code and other accessory materials for my talks.
 
 | Date | Event | Location | Language | Talk | Links |
 |------|-------|----------|---------|------|-------|
-| 2025-10-20 | FrontendConf 2025 | Moscow, Russia | RU | Interactive AMP-emails | [Slides](https://disk.360.yandex.ru/i/KtUwRPZ4HnoGag) 
-| 2025-04-07 | HolyJS 2025 Spring | Moscow, Russia | RU | Web3 Authentication in Solana Web Apps | [Slides](https://squidex.jugru.team/api/assets/srm/f205ca55-8449-49c2-9663-bdded57ad654/web3-autentifikaciya-v-veb-prilozheniyah-na-primere-solana.pdf) 
+| 2025-10-20 | FrontendConf 2025 | Moscow, Russia | RU | Interactive AMP-emails | [Slides](https://disk.360.yandex.ru/i/KtUwRPZ4HnoGag) [Video](https://youtu.be/F_JsjkT9vjg?si=E6BGjOg_cVP74Vdo)
+| 2025-04-07 | HolyJS 2025 Spring | Moscow, Russia | RU | Web3 Authentication in Solana Web Apps | [Slides](https://squidex.jugru.team/api/assets/srm/f205ca55-8449-49c2-9663-bdded57ad654/web3-autentifikaciya-v-veb-prilozheniyah-na-primere-solana.pdf) [Video](https://youtu.be/h7zBqTnhwzs?si=3SDUykCl9eG1rj7U)
 | 2024-11-15 | HolyJS 2024 Autumn | Saint Petersburg, Russia | RU | Web3 Solana for JavaScript Developers | [Slides](https://squidex.jugru.team/api/assets/srm/a432fc24-7f4d-44f1-8f84-3582b773d996/holyjs-osens-2024-prezentaciya.pdf) [Video](https://youtu.be/vA5O5baY6us?feature=shared) |
 
 
